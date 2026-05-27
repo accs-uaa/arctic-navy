@@ -95,7 +95,7 @@ If you use this repository, the algorithms, or the associated sampling designs i
 
 ### Acknowledgements
 
-Funding support to complete this work was provided by the U.S. Department of the Navy through the U.S. Fish and Wildlife Service (grant number F25AC01084). We thank Christina Coppenrath and Mathew Hamilton (USN Naval Facilities Energy Systems Command Northwest) for acting as technical points of contact, and Blaine Spellman (Natural Resources Conservation Service) for assistance developing the coastal map class schema.
+Funding support to complete this work was provided by the U.S. Department of the Navy through the U.S. Fish and Wildlife Service (grant number F25AC01084). We thank Christina Coppenrath and Mathew Hamilton (USN Naval Facilities Engineering Systems Command Northwest) for acting as technical points of contact, and Blaine Spellman (Natural Resources Conservation Service) for assistance developing the coastal map class schema.
 
 ### License
 
