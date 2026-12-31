@@ -442,4 +442,3 @@ with open(colormap_output, 'w') as f:
     for value, hex_color in value_colors.items():
         r, g, b = tuple(int(hex_color[i:i + 2], 16) for i in (0, 2, 4))
         f.write(f'{value} {r} {g} {b}\n')
-    f.write('END\n')
